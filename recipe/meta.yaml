@@ -3,7 +3,7 @@
 
 package:
   name: r-sqldf
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 954cec7b3ae5f4470ea2bc3df843c25ab53dcfc65e37ba398cd304e42c95fbfa
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
